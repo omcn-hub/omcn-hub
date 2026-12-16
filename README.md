@@ -41,8 +41,7 @@ Centra Lojistik'te **IT Yöneticisiyim**. Günlük operasyonda karşıma çıkan
 ## İletişim
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%B6mer-can-atalam%C4%B1%C5%9F-1aba63327/)
-[![YouTube](https://img.shields.io/badge/Tonga_AI-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@tongafelsefesi)
-[![Instagram](https://img.shields.io/badge/tonga.ai-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/tonga.ai/)
+[![Instagram](https://img.shields.io/badge/__om__cn__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_om_cn_/)
 
 ---
 
