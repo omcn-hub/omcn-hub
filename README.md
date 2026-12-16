@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Ömer Can Atalamış · IT Yöneticisi ve yazılım geliştirici" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/banner-telefon.svg"><img src="assets/banner.svg" alt="Ömer Can Atalamış · IT Yöneticisi ve yazılım geliştirici" width="100%"></picture></p>
 
 Centra Lojistik'te **IT Yöneticisiyim**. Günlük operasyonda karşıma çıkan sorunları web ve mobil yazılıma çeviriyorum.
 
@@ -29,7 +29,7 @@ Centra Lojistik'te **IT Yöneticisiyim**. Günlük operasyonda karşıma çıkan
 
 ## Parçalar nasıl bağlanıyor
 
-<p align="center"><img src="assets/akis.svg" alt="WhatsApp, e-posta ve belgeler ERP sistemine, oradan mobil uygulama ve raporlara akar" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/akis-telefon.svg"><img src="assets/akis.svg" alt="WhatsApp, e-posta ve belgeler ERP sistemine, oradan mobil uygulama ve raporlara akar" width="100%"></picture></p>
 
 <img src="assets/cizgi.svg" alt="" width="100%">
 
