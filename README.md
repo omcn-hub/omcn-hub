@@ -4,11 +4,20 @@ Centra Lojistik'te **IT Yöneticisiyim**. Günlük operasyonda karşıma çıkan
 
 ## Üzerinde çalıştıklarım
 
-| | |
-|---|---|
-| **Lojistik ERP** <br> Teklif, yük, sefer, filo, depo ve finans tek sistemde. <br> `Laravel` `MySQL` `Tailwind` | **Saha için mobil uygulama** <br> ERP'nin cepteki hâli: onaylar, filo ve belgeler. <br> `Flutter` `Dart` |
-| **Belge okuyan otomasyon** <br> Fiş, fatura ve belgeleri yapay zekâyla okuyup doğrulama. <br> `Gemini API` `PHP` | **Mesaj ve mail otomasyonu** <br> WhatsApp Cloud API ve IMAP ile gelen talepleri kayda dönüştürme. <br> `Webhook` `Kuyruk` |
-| **Kurumsal web siteleri** <br> Çok dilli tanıtım siteleri ve ürün katalogları. <br> `Laravel` `Filament` `Next.js` | **Yan projeler** <br> 2D bulmaca-koşu oyunu ve içerik otomasyonu denemeleri. <br> `Flutter` `Flame` `Python` |
+<table>
+<tr>
+<td width="50%" valign="top"><b>Lojistik ERP</b><br>Teklif, yük, sefer, filo, depo ve finans tek sistemde.<br><code>Laravel</code> <code>MySQL</code> <code>Tailwind</code></td>
+<td width="50%" valign="top"><b>Saha için mobil uygulama</b><br>ERP'nin cepteki hâli: onaylar, filo ve belgeler.<br><code>Flutter</code> <code>Dart</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Belge okuyan otomasyon</b><br>Fiş, fatura ve belgeleri yapay zekâyla okuyup doğrulama.<br><code>Gemini API</code> <code>PHP</code></td>
+<td width="50%" valign="top"><b>Mesaj ve mail otomasyonu</b><br>WhatsApp Cloud API ve IMAP ile gelen talepleri kayda dönüştürme.<br><code>Webhook</code> <code>Kuyruk</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Kurumsal web siteleri</b><br>Çok dilli tanıtım siteleri ve ürün katalogları.<br><code>Laravel</code> <code>Filament</code> <code>Next.js</code></td>
+<td width="50%" valign="top"><b>Yan projeler</b><br>2D bulmaca-koşu oyunu ve içerik otomasyonu denemeleri.<br><code>Flutter</code> <code>Flame</code> <code>Python</code></td>
+</tr>
+</table>
 
 > Bu işlerin çoğu özel depolarda duruyor.
 
